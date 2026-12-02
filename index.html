@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,187 +5,57 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LOST ISLAND | Official</title>
 <style>
-:root {
-  --cyan:#00f2fe;
-  --gold:#ffd700;
-  --bg:#050b14;
-}
-* {
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-  font-family:Segoe UI,Tahoma,sans-serif;
-}
-body {
-  background:radial-gradient(circle at top,#133b5c,#0a192f 50%,#050b14);
-  color:white;
-  min-height:100vh;
-  padding:35px 15px;
-}
-.wrapper {
-  max-width:850px;
-  margin:auto;
-}
-.card {
-  background:rgba(15,32,47,.88);
-  border:1px solid #00f2fe77;
-  border-radius:20px;
-  padding:30px;
-  margin-bottom:25px;
-  text-align:center;
-  box-shadow:0 0 25px #00f2fe22;
-}
-.tag {
-  color:var(--cyan);
-  border:1px solid var(--cyan);
-  padding:7px 17px;
-  border-radius:30px;
-  display:inline-block;
-  margin-bottom:20px;
-  letter-spacing:2px;
-}
-h1 {
-  font-size:clamp(2.3rem,8vw,4rem);
-  color:var(--gold);
-  letter-spacing:4px;
-  text-shadow:0 0 25px #ffd70066;
-}
-h2 {
-  color:var(--cyan);
-  margin-bottom:15px;
-}
-p {
-  color:#c9d8e5;
-  line-height:1.7;
-}
-.subtitle {
-  color:#ff7777;
-  margin:15px 0;
-}
-.countdown {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:10px;
-  margin:25px 0;
-}
-.time {
-  background:#071b2b;
-  border:1px solid #00f2fe66;
-  border-radius:12px;
-  padding:17px 5px;
-}
-.time strong {
-  display:block;
-  color:var(--cyan);
-  font-size:2rem;
-}
-.time span {
-  color:#aaa;
-  font-size:.7rem;
-}
-button {
-  background:var(--cyan);
-  color:#06121b;
-  border:0;
-  padding:12px 20px;
-  margin:6px;
-  border-radius:8px;
-  font-weight:bold;
-  cursor:pointer;
-}
-button:hover {
-  filter:brightness(1.2);
-}
-.gold {background:var(--gold)}
-.red {background:#ff4757;color:white}
-input,textarea {
-  width:100%;
-  padding:13px;
-  margin:8px 0;
-  background:#07111a;
-  border:1px solid #00f2fe66;
-  color:white;
-  border-radius:8px;
-}
-textarea {
-  resize:vertical;
-  min-height:120px;
-}
-input[type=file] {
-  background:#102438;
-}
-#loginPanel,#adminPanel {
-  display:none;
-  margin-top:20px;
-}
-.gallery {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-  gap:15px;
-  margin-top:20px;
-}
-.leak {
-  background:#071b2b;
-  border:1px solid #ffffff22;
-  padding:15px;
-  border-radius:12px;
-  text-align:left;
-  overflow-wrap:anywhere;
-}
-.leak h3 {
-  color:var(--gold);
-  margin:10px 0;
-}
-.leak img,.leak video {
-  width:100%;
-  border-radius:8px;
-  margin-top:8px;
-}
-.leak .date {
-  font-size:.75rem;
-  color:#829caf;
-  margin-top:10px;
-}
-.small {
-  font-size:.8rem;
-  color:#8da8bb;
-}
-footer {
-  text-align:center;
-  padding:25px;
-  color:#789;
-}
-.hidden {display:none}
-@media(max-width:480px) {
-  .card {padding:20px 13px}
-  .countdown {gap:5px}
-  .time strong {font-size:1.5rem}
-}
+:root { --cyan:#00f2fe; --gold:#ffd700; --bg:#050b14; }
+* { box-sizing:border-box; margin:0; padding:0; font-family:Segoe UI,Tahoma,sans-serif; }
+body { background:radial-gradient(circle at top,#133b5c,#0a192f 50%,#050b14); color:white; min-height:100vh; padding:35px 15px; }
+.wrapper { max-width:850px; margin:auto; }
+.card { background:rgba(15,32,47,.88); border:1px solid #00f2fe77; border-radius:20px; padding:30px; margin-bottom:25px; text-align:center; box-shadow:0 0 25px #00f2fe22; }
+.tag { color:var(--cyan); border:1px solid var(--cyan); padding:7px 17px; border-radius:30px; display:inline-block; margin-bottom:20px; letter-spacing:2px; }
+h1 { font-size:clamp(2.3rem,8vw,4rem); color:var(--gold); letter-spacing:4px; text-shadow:0 0 25px #ffd70066; }
+h2 { color:var(--cyan); margin-bottom:15px; }
+p { color:#c9d8e5; line-height:1.7; }
+.subtitle { color:#ff7777; margin:15px 0; }
+.countdown { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:25px 0; }
+.time { background:#071b2b; border:1px solid #00f2fe66; border-radius:12px; padding:17px 5px; }
+.time strong { display:block; color:var(--cyan); font-size:2rem; }
+.time span { color:#aaa; font-size:.7rem; }
+button { background:var(--cyan); color:#06121b; border:0; padding:12px 20px; margin:6px; border-radius:8px; font-weight:bold; cursor:pointer; }
+button:hover { filter:brightness(1.2); }
+button:disabled { opacity:.55; cursor:wait; }
+.gold { background:var(--gold); } .red { background:#ff4757;color:white; }
+input,textarea { width:100%; padding:13px; margin:8px 0; background:#07111a; border:1px solid #00f2fe66; color:white; border-radius:8px; }
+textarea { resize:vertical; min-height:120px; }
+input[type=file] { background:#102438; }
+#loginPanel,#adminPanel { display:none; margin-top:20px; }
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:15px; margin-top:20px; }
+.leak { background:#071b2b; border:1px solid #ffffff22; padding:15px; border-radius:12px; text-align:left; overflow-wrap:anywhere; }
+.leak h3 { color:var(--gold); margin:10px 0; }
+.leak img,.leak video { width:100%; border-radius:8px; margin-top:8px; }
+.leak .date { font-size:.75rem; color:#829caf; margin-top:10px; }
+.small { font-size:.8rem; color:#8da8bb; }
+footer { text-align:center; padding:25px; color:#789; }
+.status { min-height:1.4em; margin-top:8px; }
+@media(max-width:480px) { .card {padding:20px 13px} .countdown {gap:5px} .time strong {font-size:1.5rem} }
 </style>
 </head>
 <body>
 <div class="wrapper">
-
-<!-- MAIN HERO -->
 <section class="card">
   <div class="tag">OFFICIAL ROBLOX GAME</div>
   <h1>LOST ISLAND</h1>
   <p class="subtitle">A NEW SURVIVAL EXPERIENCE IS COMING...</p>
   <p>EXPLORE • SURVIVE • BUILD • DISCOVER</p>
-
   <div class="countdown">
     <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
     <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
     <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
     <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
   </div>
-
   <h2>JUST WAIT...</h2>
   <p>BEBO AND ZOZ ARE WORKING ON SOMETHING BIG!</p>
   <p>W GAME 🔥</p>
 </section>
 
-<!-- GAME INFO -->
 <section class="card">
   <h2>🏝️ ABOUT THE GAME</h2>
   <p>Survive on a mysterious abandoned island.</p>
@@ -194,41 +63,36 @@ footer {
   <p>Can you survive?</p>
 </section>
 
-<!-- ADMIN -->
 <section class="card">
   <h2>🔐 DEVELOPER ACCESS</h2>
-  <button onclick="showLogin()">ADMIN LOGIN</button>
-
+  <button id="showLoginButton" type="button">ADMIN LOGIN</button>
   <div id="loginPanel">
-    <input id="password" type="password" placeholder="Admin password">
-    <button onclick="login()">LOGIN</button>
-    <p id="loginMessage" class="small"></p>
+    <input id="email" type="email" autocomplete="username" placeholder="Developer email">
+    <input id="password" type="password" autocomplete="current-password" placeholder="Developer password">
+    <button id="loginButton" type="button">LOGIN</button>
+    <p id="loginMessage" class="small status" role="status"></p>
   </div>
-
   <div id="adminPanel">
     <h2>DEVELOPER CONTROL PANEL</h2>
-    <p>Welcome, BEBO!</p>
-
-    <input id="leakTitle" placeholder="Leak title">
-    <input id="leakDescription" placeholder="Short description">
-
-    <textarea id="leakText" placeholder="Write your leak or announcement here..."></textarea>
-
-    <p class="small">OPTIONAL: Upload an image or video</p>
+    <p>Welcome, developer!</p>
+    <input id="leakTitle" maxlength="120" placeholder="Leak title">
+    <input id="leakDescription" maxlength="240" placeholder="Short description">
+    <textarea id="leakText" maxlength="10000" placeholder="Write your leak or announcement here..."></textarea>
+    <p class="small">OPTIONAL: Upload an image or video (maximum 50 MB)</p>
     <input id="leakFile" type="file" accept="image/*,video/*">
-
-    <button class="gold" onclick="uploadLeak()">PUBLISH LEAK</button>
-    <button class="red" onclick="logout()">LOG OUT</button>
-    <p id="uploadMessage" class="small"></p>
+    <button class="gold" id="publishButton" type="button">PUBLISH LEAK</button>
+    <button class="red" id="logoutButton" type="button">LOG OUT</button>
+    <p id="uploadMessage" class="small status" role="status"></p>
   </div>
 </section>
 
-<!-- LEAKS -->
 <section class="card">
   <h2>📢 LATEST LEAKS</h2>
   <p>Official development news and exclusive previews.</p>
+  <button id="refreshButton" type="button">REFRESH LEAKS</button>
   <div id="leakGallery" class="gallery"></div>
-  <p id="emptyMessage" class="small">No leaks published yet...</p>
+  <p id="emptyMessage" class="small">Loading leaks...</p>
+  <p id="galleryMessage" class="small status" role="status"></p>
 </section>
 
 <footer>
@@ -238,172 +102,302 @@ footer {
 </footer>
 </div>
 
+<!-- Supabase browser client. The publishable/anon key is intended for browser use with RLS enabled. -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-// COUNTDOWN
-const launchDate = new Date("2026-12-03T20:45:00+02:00");
+/*
+  SET THESE TWO VALUES using Supabase > Project Settings > API.
+  Use the Project URL and Publishable key (or legacy anon key).
+  NEVER put the service_role/secret key in this file.
+*/
+const SUPABASE_URL = "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE";
+const SUPABASE_ANON_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY_HERE";
+const STORAGE_BUCKET = "leaks-media";
 
+const configReady =
+  SUPABASE_URL.startsWith("https://") &&
+  !SUPABASE_URL.includes("PASTE_") &&
+  SUPABASE_ANON_KEY &&
+  !SUPABASE_ANON_KEY.includes("PASTE_");
+
+let supabaseClient = null;
+let currentUserIsAdmin = false;
+
+if (window.supabase && configReady) {
+  supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+}
+
+const $ = (id) => document.getElementById(id);
+
+// Countdown (preserved from the original website)
+const launchDate = new Date("2026-12-03T20:45:00+02:00");
 function updateCountdown() {
-  const diff = Math.max(0,launchDate-new Date());
-  document.getElementById("days").textContent =
-    String(Math.floor(diff/86400000)).padStart(2,"0");
-  document.getElementById("hours").textContent =
-    String(Math.floor(diff/3600000)%24).padStart(2,"0");
-  document.getElementById("minutes").textContent =
-    String(Math.floor(diff/60000)%60).padStart(2,"0");
-  document.getElementById("seconds").textContent =
-    String(Math.floor(diff/1000)%60).padStart(2,"0");
+  const diff = Math.max(0, launchDate - new Date());
+  $("days").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+  $("hours").textContent = String(Math.floor(diff / 3600000) % 24).padStart(2, "0");
+  $("minutes").textContent = String(Math.floor(diff / 60000) % 60).padStart(2, "0");
+  $("seconds").textContent = String(Math.floor(diff / 1000) % 60).padStart(2, "0");
 }
 updateCountdown();
-setInterval(updateCountdown,1000);
+setInterval(updateCountdown, 1000);
 
-// ADMIN LOGIN
-const ADMIN_PASSWORD = "BEBOANDEZZTHEDEVS";
+function setMessage(id, message) { $(id).textContent = message; }
 
 function showLogin() {
-  document.getElementById("loginPanel").style.display="block";
+  if (!supabaseClient) {
+    setMessage("loginMessage", "Website setup is incomplete: add the Supabase Project URL and publishable key in index.html.");
+    $("loginPanel").style.display = "block";
+    return;
+  }
+  $("loginPanel").style.display = "block";
 }
-function login() {
-  if(document.getElementById("password").value===ADMIN_PASSWORD) {
-    document.getElementById("adminPanel").style.display="block";
-    document.getElementById("loginPanel").style.display="none";
-    renderLeaks();
+
+async function checkAdminSession(session) {
+  currentUserIsAdmin = false;
+  $("adminPanel").style.display = "none";
+  if (!session || !supabaseClient) return false;
+
+  const { data, error } = await supabaseClient.rpc("is_leak_admin");
+  if (error || data !== true) {
+    await supabaseClient.auth.signOut();
+    setMessage("loginMessage", "This account is not authorized as a LOST ISLAND developer.");
+    return false;
+  }
+
+  currentUserIsAdmin = true;
+  $("adminPanel").style.display = "block";
+  $("loginPanel").style.display = "none";
+  setMessage("loginMessage", "");
+  return true;
+}
+
+async function login() {
+  if (!supabaseClient) {
+    setMessage("loginMessage", "Add your Supabase URL and publishable key first.");
+    return;
+  }
+  const email = $("email").value.trim();
+  const password = $("password").value;
+  if (!email || !password) {
+    setMessage("loginMessage", "Enter your developer email and password.");
+    return;
+  }
+
+  $("loginButton").disabled = true;
+  setMessage("loginMessage", "Signing in...");
+  const { data, error } = await supabaseClient.auth.signInWithPassword({ email, password });
+  $("loginButton").disabled = false;
+
+  if (error) {
+    setMessage("loginMessage", "Login failed: " + error.message);
+    return;
+  }
+  await checkAdminSession(data.session);
+}
+
+async function logout() {
+  if (supabaseClient) await supabaseClient.auth.signOut();
+  currentUserIsAdmin = false;
+  $("adminPanel").style.display = "none";
+  $("loginPanel").style.display = "none";
+  $("password").value = "";
+  setMessage("loginMessage", "Logged out.");
+}
+
+function makeMediaElement(leak) {
+  if (!leak.media_url || !leak.media_type) return null;
+  const isVideo = leak.media_type.startsWith("video/");
+  const media = document.createElement(isVideo ? "video" : "img");
+  media.src = leak.media_url;
+  if (isVideo) {
+    media.controls = true;
+    media.preload = "metadata";
   } else {
-    document.getElementById("loginMessage").textContent="Wrong password!";
+    media.alt = leak.title || "LOST ISLAND leak image";
+    media.loading = "lazy";
   }
-}
-function logout() {
-  document.getElementById("adminPanel").style.display="none";
-  document.getElementById("loginPanel").style.display="none";
-  document.getElementById("password").value="";
-  renderLeaks();
+  return media;
 }
 
-// SAFE STORAGE
-function getLeaks() {
-  try {
-    return JSON.parse(localStorage.getItem("lostIslandLeaks")||"[]");
-  } catch {
-    return [];
-  }
-}
+async function renderLeaks() {
+  const gallery = $("leakGallery");
+  gallery.replaceChildren();
+  $("emptyMessage").style.display = "block";
+  setMessage("galleryMessage", "");
 
-// PUBLISH TEXT, IMAGE OR VIDEO
-function uploadLeak() {
-  const title=document.getElementById("leakTitle").value.trim();
-  const description=document.getElementById("leakDescription").value.trim();
-  const text=document.getElementById("leakText").value.trim();
-  const file=document.getElementById("leakFile").files[0];
-  const message=document.getElementById("uploadMessage");
-
-  if(!title || (!text&&!file)) {
-    message.textContent="Enter a title and text or choose a file!";
-    return;
-  }
-  if(file && file.size>1024*1024) {
-    message.textContent="File must be smaller than 1 MB in this local demo.";
-    return;
-  }
-  if(file && !file.type.startsWith("image/") &&
-     !file.type.startsWith("video/")) {
-    message.textContent="Only images and videos are supported.";
+  if (!supabaseClient) {
+    $("emptyMessage").textContent = "The leak feed is waiting for Supabase configuration.";
     return;
   }
 
-  function save(data="",type="text") {
-    const leaks=getLeaks();
-    leaks.unshift({
-      title,description,text,data,type,
-      date:new Date().toLocaleString()
-    });
+  const { data: leaks, error } = await supabaseClient
+    .from("leaks")
+    .select("id,title,description,body,media_url,media_type,storage_path,created_at")
+    .order("created_at", { ascending: false });
 
-    try {
-      localStorage.setItem("lostIslandLeaks",JSON.stringify(leaks));
-    } catch(error) {
-      message.textContent="Browser storage full. Try a smaller file.";
-      return;
-    }
-
-    document.getElementById("leakTitle").value="";
-    document.getElementById("leakDescription").value="";
-    document.getElementById("leakText").value="";
-    document.getElementById("leakFile").value="";
-    message.textContent="LEAK PUBLISHED SUCCESSFULLY!";
-    renderLeaks();
-  }
-
-  if(!file) {
-    save();
+  if (error) {
+    $("emptyMessage").textContent = "Could not load leaks.";
+    setMessage("galleryMessage", error.message);
     return;
   }
 
-  const reader=new FileReader();
-  reader.onload=()=>save(reader.result,file.type);
-  reader.onerror=()=>message.textContent="File could not be read.";
-  reader.readAsDataURL(file);
-}
+  $("emptyMessage").style.display = leaks.length ? "none" : "block";
+  $("emptyMessage").textContent = "No leaks published yet...";
 
-// DISPLAY LEAKS
-function renderLeaks() {
-  const gallery=document.getElementById("leakGallery");
-  const leaks=getLeaks();
-  gallery.innerHTML="";
-  document.getElementById("emptyMessage").style.display=
-    leaks.length?"none":"block";
+  for (const leak of leaks) {
+    const card = document.createElement("article");
+    card.className = "leak";
 
-  leaks.forEach((leak,index)=>{
-    const card=document.createElement("article");
-    card.className="leak";
-
-    const heading=document.createElement("h3");
-    heading.textContent=leak.title;
+    const heading = document.createElement("h3");
+    heading.textContent = leak.title || "Untitled leak";
     card.append(heading);
 
-    if(leak.description) {
-      const desc=document.createElement("p");
-      desc.textContent=leak.description;
+    if (leak.description) {
+      const desc = document.createElement("p");
+      desc.textContent = leak.description;
       card.append(desc);
     }
 
-    if(leak.text) {
-      const content=document.createElement("p");
-      content.style.whiteSpace="pre-wrap";
-      content.textContent=leak.text;
+    if (leak.body) {
+      const content = document.createElement("p");
+      content.style.whiteSpace = "pre-wrap";
+      content.textContent = leak.body;
       card.append(content);
     }
 
-    if(leak.data) {
-      const media=document.createElement(
-        leak.type.startsWith("video/")?"video":"img"
-      );
-      media.src=leak.data;
-      if(media.tagName==="VIDEO") media.controls=true;
-      else media.alt=leak.title;
-      card.append(media);
-    }
+    const media = makeMediaElement(leak);
+    if (media) card.append(media);
 
-    const date=document.createElement("p");
-    date.className="date";
-    date.textContent=leak.date||"";
+    const date = document.createElement("p");
+    date.className = "date";
+    date.textContent = leak.created_at ? new Date(leak.created_at).toLocaleString() : "";
     card.append(date);
 
-    if(document.getElementById("adminPanel").style.display==="block") {
-      const remove=document.createElement("button");
-      remove.className="red";
-      remove.textContent="DELETE";
-      remove.onclick=()=>{
-        if(!confirm("Delete this leak?")) return;
-        const updated=getLeaks();
-        updated.splice(index,1);
-        localStorage.setItem("lostIslandLeaks",JSON.stringify(updated));
-        renderLeaks();
-      };
+    if (currentUserIsAdmin) {
+      const remove = document.createElement("button");
+      remove.className = "red";
+      remove.type = "button";
+      remove.textContent = "DELETE";
+      remove.addEventListener("click", () => deleteLeak(leak));
       card.append(remove);
     }
     gallery.append(card);
-  });
+  }
 }
 
-renderLeaks();
+async function uploadLeak() {
+  if (!supabaseClient || !currentUserIsAdmin) {
+    setMessage("uploadMessage", "Please sign in with an authorized developer account first.");
+    return;
+  }
+
+  const title = $("leakTitle").value.trim();
+  const description = $("leakDescription").value.trim();
+  const body = $("leakText").value.trim();
+  const file = $("leakFile").files[0];
+
+  if (!title || (!body && !file)) {
+    setMessage("uploadMessage", "Enter a title and some text or choose an image/video.");
+    return;
+  }
+  if (file && file.size > 50 * 1024 * 1024) {
+    setMessage("uploadMessage", "The file must be 50 MB or smaller.");
+    return;
+  }
+  if (file && !file.type.startsWith("image/") && !file.type.startsWith("video/")) {
+    setMessage("uploadMessage", "Only image and video files are supported.");
+    return;
+  }
+
+  $("publishButton").disabled = true;
+  setMessage("uploadMessage", "Publishing leak...");
+  let storagePath = null;
+  let mediaUrl = null;
+
+  try {
+    if (file) {
+      const { data: userData, error: userError } = await supabaseClient.auth.getUser();
+      if (userError || !userData.user) throw new Error("Your developer session expired. Please log in again.");
+
+      const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
+      storagePath = `${userData.user.id}/${crypto.randomUUID()}-${safeName}`;
+
+      const { error: uploadError } = await supabaseClient.storage
+        .from(STORAGE_BUCKET)
+        .upload(storagePath, file, { contentType: file.type, upsert: false });
+
+      if (uploadError) throw uploadError;
+      const { data: publicData } = supabaseClient.storage.from(STORAGE_BUCKET).getPublicUrl(storagePath);
+      mediaUrl = publicData.publicUrl;
+    }
+
+    const { error: insertError } = await supabaseClient.from("leaks").insert({
+      title,
+      description: description || null,
+      body: body || null,
+      media_url: mediaUrl,
+      media_type: file ? file.type : null,
+      storage_path: storagePath
+    });
+
+    if (insertError) {
+      if (storagePath) await supabaseClient.storage.from(STORAGE_BUCKET).remove([storagePath]);
+      throw insertError;
+    }
+
+    $("leakTitle").value = "";
+    $("leakDescription").value = "";
+    $("leakText").value = "";
+    $("leakFile").value = "";
+    setMessage("uploadMessage", "LEAK PUBLISHED! Everyone can now see it.");
+    await renderLeaks();
+  } catch (error) {
+    setMessage("uploadMessage", "Publish failed: " + (error.message || "Unknown error"));
+  } finally {
+    $("publishButton").disabled = false;
+  }
+}
+
+async function deleteLeak(leak) {
+  if (!currentUserIsAdmin || !supabaseClient) return;
+  if (!confirm("Delete this leak permanently?")) return;
+
+  setMessage("galleryMessage", "Deleting leak...");
+  try {
+    if (leak.storage_path) {
+      const { error: storageError } = await supabaseClient.storage
+        .from(STORAGE_BUCKET)
+        .remove([leak.storage_path]);
+      if (storageError) throw storageError;
+    }
+
+    const { error } = await supabaseClient.from("leaks").delete().eq("id", leak.id);
+    if (error) throw error;
+    setMessage("galleryMessage", "Leak deleted.");
+    await renderLeaks();
+  } catch (error) {
+    setMessage("galleryMessage", "Delete failed: " + (error.message || "Unknown error"));
+  }
+}
+
+$("showLoginButton").addEventListener("click", showLogin);
+$("loginButton").addEventListener("click", login);
+$("logoutButton").addEventListener("click", logout);
+$("publishButton").addEventListener("click", uploadLeak);
+$("refreshButton").addEventListener("click", renderLeaks);
+
+if (supabaseClient) {
+  supabaseClient.auth.getSession().then(async ({ data }) => {
+    await checkAdminSession(data.session);
+    await renderLeaks();
+  });
+  supabaseClient.auth.onAuthStateChange((_event, session) => {
+    // Defer the admin check to avoid locking the auth callback during network requests.
+    setTimeout(() => checkAdminSession(session), 0);
+  });
+} else {
+  $("emptyMessage").textContent = "Supabase setup is not finished yet.";
+}
 </script>
 </body>
 </html>
