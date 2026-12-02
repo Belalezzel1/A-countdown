@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> LOST ISLAND ROBLOX GAME </title>
+<style>
+  body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 2px solid #00f2fe;
+    border-radius: 20px;
+    padding: 40px 50px;
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.3);
+    max-width: 600px;
+  }
+
+  h1 {
+    color: #00f2fe;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    color: #ffd700;
+    font-size: 1.8rem;
+    margin: 10px 0;
+  }
+
+  h3 {
+    color: #ff6b6b;
+    font-size: 1.3rem;
+    margin: 10px 0;
+  }
+
+  h6 {
+    background: #28a745;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin: 10px 0;
+  }
+
+  h10 {
+    display: block;
+    color: #a8dadc;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 15px 0;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #f1faee;
+    margin: 15px 0 25px 0;
+  }
+
+  h11 {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #00ff88;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px 30px;
+    border-radius: 12px;
+    border: 1px solid #00ff88;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <h1> MADE BY @BELALEZZELARAB_ALT !!! </h1>
+    <h2>LOST ISLAND ???</h2>
+    <h3>JUST WAIT ???</h3>
+    <h6> W GAME </h6>
+    <h10>BELAL AND EZZ</h10>
+    <p> THAT GAME WILL BE VERY GOOOOOOOOOOOOOOOOOD <br> INSHAALLAH</p>
+    <h11 id="countdown">Loading...</h11>
+  </div>
+
+<script>
+  const targetDate = new Date("December 3, 2026 20:45:00").getTime();
+
+  const timer = setInterval(function() {
+    const now = new Date().getTime();
+    const distance = targetDate - now;
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").innerHTML = 
+      days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+    if (distance < 0) {
+      clearInterval(timer);
+      document.getElementById("countdown").innerHTML = "TIME'S UP! PLAY NOW!";
+    }
+  }, 1000);
+</script>
+</body>
+</html>
